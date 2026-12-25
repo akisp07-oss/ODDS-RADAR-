@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090e18">
+<title>Odds Radar</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#090e18;color:#f4f6fb;font-family:Arial,sans-serif}
+header{padding:22px 18px;background:#111a2a;border-bottom:1px solid #26334a}
+.logo{font-size:25px;font-weight:900;letter-spacing:1px}
+.logo span{color:#28d990}
+.sub{color:#8e9bb1;font-size:12px;margin-top:5px}
+main{padding:18px;max-width:750px;margin:auto}
+h2{font-size:17px;margin:20px 0 12px}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.card{background:#141f30;border:1px solid #26334a;border-radius:13px;padding:17px}
+.number{font-size:25px;font-weight:bold;color:#28d990}
+.caption{font-size:12px;color:#a6b1c3;margin-top:6px}
+.status{background:#142c28;color:#28d990;padding:10px;border-radius:9px;font-size:12px;margin-top:18px}
+.panel{background:#141f30;border:1px solid #26334a;border-radius:13px;padding:16px;margin-top:14px}
+button{background:#28d990;color:#07130e;border:0;border-radius:9px;padding:12px 16px;font-weight:bold;width:100%;margin-top:12px}
+nav{display:flex;justify-content:space-around;position:fixed;bottom:0;left:0;right:0;background:#111a2a;border-top:1px solid #26334a;padding:15px 3px;font-size:11px;color:#aab6c9}
+nav span{cursor:pointer}
+footer{height:65px}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">ODDS <span>RADAR</span></div>
+<div class="sub">SPORTS ODDS INTELLIGENCE</div>
+</header>
+<main>
+<h2>Πίνακας ελέγχου</h2>
+<div class="stats">
+<div class="card"><div class="number" id="sports">--</div><div class="caption">Αθλήματα</div></div>
+<div class="card"><div class="number" id="matches">--</div><div class="caption">Αγώνες</div></div>
+<div class="card"><div class="number">LIVE</div><div class="caption">Παρακολούθηση αποδόσεων</div></div>
+<div class="card"><div class="number">SCAN</div><div class="caption">Ανίχνευση μεταβολών</div></div>
+</div>
+<div class="status">● Αρχική έκδοση – αναμονή σύνδεσης API</div>
+<h2>Odds Scanner</h2>
+<div class="panel">
+<strong>Εντοπισμός μεταβολών</strong>
+<p class="caption">Εδώ θα εμφανίζονται οι σημαντικές αυξήσεις και μειώσεις αποδόσεων.</p>
+</div>
+<h2>Αθλητικές διοργανώσεις</h2>
+<div class="panel">
+<strong>Όλα τα αθλήματα</strong>
+<p class="caption">Η λίστα διοργανώσεων θα φορτώνεται από το The Odds API.</p>
+</div>
+<footer></footer>
+</main>
+<nav>
+<span>⌂ Αρχική</span>
+<span>◉ Αγώνες</span>
+<span>⌁ Scanner</span>
+<span>▤ Ιστορικό</span>
+</nav>
+</body>
+</html>
